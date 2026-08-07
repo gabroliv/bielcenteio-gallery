@@ -14,6 +14,9 @@ export default function Colophon() {
           <Link to="/press" className="inline-block mt-3 text-cream/45 hover:text-cream transition-colors normal-case tracking-normal font-serif italic text-xs">
             {t('pressKit.label')}
           </Link>
+          <Link to="/story" className="inline-block mt-1.5 text-cream/45 hover:text-cream transition-colors normal-case tracking-normal font-serif italic text-xs">
+            {t('story.label')}
+          </Link>
         </div>
         <div className="col-span-6 md:col-span-3">
           <p className="text-cream/30 mb-1.5">{t('colophon.setIn')}</p>

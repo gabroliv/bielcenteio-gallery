@@ -1,5 +1,0 @@
-## Pages
-- [Untitled Page](/admin): No description available
-- [Untitled Page](/): No description available
-- [Untitled Page](/login): No description available
-- [Untitled Page](/press): No description available

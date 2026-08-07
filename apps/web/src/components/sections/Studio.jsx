@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -41,6 +42,12 @@ export default function Studio() {
               </motion.div>
             ))}
           </div>
+
+          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.25 }}>
+            <Link to="/story" className="inline-block mt-10 font-serif italic text-cream/55 hover:text-cream transition-colors text-base md:text-lg">
+              {t('studio.storyLink')} →
+            </Link>
+          </motion.div>
 
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.3 }}>
             <div className="mt-12 pt-8 border-t border-cream/10 grid grid-cols-2 gap-y-6 gap-x-8 text-[11px] tracking-[0.18em] uppercase text-cream/60">
